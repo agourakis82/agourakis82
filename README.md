@@ -20,7 +20,7 @@
   <a href="https://huggingface.co/chiuratto-AIgourakis">Hugging Face</a>
 </p>
 
-MD candidate at São Leopoldo Mandic. M.Sc. student in Biomaterials & Regenerative Medicine at PUC-SP.
+MSc in Biomaterials & Regenerative Medicine, PUC-SP. Medical school completed at São Leopoldo Mandic.
 
 ---
 
